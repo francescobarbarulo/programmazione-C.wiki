@@ -113,18 +113,32 @@ L'array può essere passato come _riferimento_ nei due seguenti modi equivalenti
 - `fun(&b[0], 6)`;
 
 
-### Array multidimensionali
+## Array multidimensionali
 
 La dichiarazione di un vettore a più dimensioni deve specificare la grandezza di tutte le dimensioni, o di tutte le dimensioni tranne la prima se inizializzato.
+
+La dichiarazione di un array a più dimensioni come argomento formale deve specificare la grandezza di tutte le dimensioni tranne la prima.
 
 Esempio:
 
 ```c
-int m1[2][3] = {1, 2, 3, 4, 5, 6};    // anche: int m1[][3]
-int m2[][3] = {{1, 2, 3}, {4, 5, 6}};
+void stampa(int m[][3], int r, int c){
+  for (int i = 0; i < r; i++){
+    for (int j = 0; j < c; j++){
+      printf("%d\t", m[i][j]);
+    }
+    printf("\n");
+  }
+}
+
+int main(){
+  int m1[2][3] = {1, 2, 3, 4, 5, 6};    // anche: int m1[][3]
+  int m2[][3] = {{1, 2, 3}, {4, 5, 6}};
+  stampa(m1, 2, 3);
+}
 ```
 
-Gli array multidimensionali possono essere passati come argomento mediante l'utilizzo di puntatori.
+Gli array multidimensionali possono essere passati anche come argomento mediante l'utilizzo di puntatori. In questo caso è necessario utilizzare l'aritmetica dei puntatori.
 
 Esempio:
 
@@ -139,13 +153,13 @@ void inizializza(int *m, int r, int c){
 
 int main(){
   int mat[2][3];
-  inizializza((int *)mat, 2, 3); // anche: &mat[0][0] o mat[0]
+  inizializza((int*)mat, 2, 3); // anche: &mat[0][0] o mat[0]
 }
 ```
 
 ## Stringhe
 
-Una stringa è una sequenza di caratteri. In C non esiste il tipo stringa. L'oggetto stringa è un array di caratteri in cui è memorizzata una stringa (un carattere per elemento) e il carattere nullo (`'\0'`) finale.
+In C non esiste il tipo stringa. L'oggetto stringa è un array di caratteri in cui è memorizzata una stringa (un carattere per elemento) e il carattere nullo (`'\0'`) finale.
 
 Esempio:
 
