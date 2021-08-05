@@ -3,13 +3,11 @@ Il linguaggio C è un tipo di linguaggio **compilato**, ovvero viene prima trado
 
 Il programmatore deve:
 
-1. Scrivere il codice sorgente
+1. Scrivere il codice sorgente;
 
-2. Compilarlo tramite `gcc file_sorgente.c`
+2. Compilarlo tramite `gcc file_sorgente.c`;
 
-3. Eseguire il file binario generato allo step 2 (default `./a.out`)
-
-## Le basi
+3. Eseguire il file binario generato allo step 2 (default `./a.out`).
 
 Il più semplice programma in C è il seguente:
 
