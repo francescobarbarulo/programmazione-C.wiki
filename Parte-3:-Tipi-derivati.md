@@ -73,9 +73,9 @@ for (int i = 0; i < numero_elementi_a; i++){
 
 Operazioni aritmetiche (`a + b`), di confronto (`a == b`) e di assegnamento (`a = b`) **non** sono permesse.
 
-### Array e puntatori
+NOTA: L'identificatore dell'array identifica l'indirizzo del primo elemento dell'array (`a` rappresenta `&a[0]`).
 
-L'identificatore dell'array identifica l'indirizzo del primo elemento dell'array (`a` rappresenta `&a[0]`).
+### Array e puntatori
 
 L'**aritmetica dei puntatori** permette di calcolare indirizzi con la seguente regola:
 
