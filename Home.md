@@ -9,3 +9,5 @@ Questi appunti prendono spunto dal programma di Informatica del III anno Liceo S
 - [Parte 3: Tipi derivati](https://github.com/francescobarbarulo/programmazione-C/wiki/Parte-3:-Tipi-derivati) - puntatori, array, stringhe, strutture
 
 - [Parte 4: Tipi di dato astratto](https://github.com/francescobarbarulo/programmazione-C/wiki/Parte-4:-Tipi-di-dato-astratto) - pila e coda
+
+- [Parte 5: Memoria dinamica](https://github.com/francescobarbarulo/programmazione-C/wiki/Parte-5:-Memoria-dinamica)
