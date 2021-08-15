@@ -60,8 +60,8 @@ Se non specificata, la dimensione può essere ricavata facendo uso dell'operator
 Esempio:
 
 ```c
-printf("Dimensione array: %lu\t%lu\n", sizeof a, sizeof b);
-
+printf("Dimensione array: %lu\t%lu\n", sizeof a, sizeof b); // Dimensione array: 16 24
+                                                            
 int numero_elementi_a = sizeof a/sizeof(int);
 int numero_elementi_b = sizeof b/sizeof(int);
 printf("Numero di elementi: %d\t%d\n", numero_elementi_a, numero_elementi_b);
@@ -161,14 +161,17 @@ int main(){
 
 In C non esiste il tipo stringa. L'oggetto stringa è un array di caratteri in cui è memorizzata una stringa (un carattere per elemento) e il carattere nullo (`'\0'`) finale.
 
+La libreria `string.h` contiene alcune funzioni utili per manipolare le stringhe, tra cui `int strlen(const char*)`, che restituisce la lunghezza della stringa passata come argomento (NOTA: il valore restituito è inferiore di 1 al numero di caratteri effettivi, perché il carattere nullo non viene contato).
+
 Esempio:
 
 ```c
-char s1[] = "ciao";         // inizializzazione
-printf("%lu\n", sizeof s1); // 5
+char s1[] = "ciao";            // inizializzazione
+printf("%lu\n", sizeof s1);    // 5
+printf("%lu\n", strlen(s1));   // 4
 
 char s2[6];
-s2 = "ciao";                // ERRORE: Assegnamento tra array
+s2 = "ciao";                   // ERRORE: Assegnamento tra array
 ```
 
 Per leggere una stringa da tastiera è possibile usare `scanf()` con il simbolo `%s`.
