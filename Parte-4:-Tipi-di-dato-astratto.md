@@ -64,7 +64,7 @@ void stampa(pila *p){
 ```
 
 ## Coda
-La _coda_ segue la regola di accesso **FIFO** (**F**irst **I**n **F**irst **O**ut), in cui il primo dato inserito è il primo ad essere estratto. Le operazioni che modificano lo stato della pila sono:
+La _coda_ segue la regola di accesso **FIFO** (**F**irst **I**n **F**irst **O**ut), in cui il primo dato inserito è il primo ad essere estratto. Le operazioni che modificano lo stato della coda sono:
 
 - `enqueue`: per inserire un elemento in coda
 
