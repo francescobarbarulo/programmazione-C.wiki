@@ -35,3 +35,38 @@ int main(){
 }
 ```
 
+Per allocare dinamicamente un array multidimensionale è utile far riferimento alla figura riportata qui sotto:
+
+```
+ mat
++---+    +---+    +---+---+---+---+
+|   | -> |   | -> |   |   |   |   |
++---+    +---+    +---+---+---+---+
+         |   | -> |   |   |   |   |
+         +---+    +---+---+---+---+
+         |   | -> |   |   |   |   |
+         +---+    +---+---+---+---+
+```
+
+In questo esempio, per semplicità, si vuole allocare dinamicamente una matrice di interi.
+
+1. Prima di tutto dobbiamo allocare un array di puntatori a interi di dimensione pari al numero di righe.
+
+2. Ogni elemento di questo array, è un puntatore che punta ad un array di interi di dimensione pari al numero di colonne, anch'esso allocato dinamicamente.
+
+Esempio:
+
+```c
+#include <stdlib.h>
+
+int main(){
+  int n, m;
+  scanf("%d", &n);                             // numero di righe
+  scanf("%d", &m);                             // numero di colonne
+  int **mat = (int**)malloc(sizeof(int*) * n); // passo 1
+  for (int i = 0; i < n; i++){
+    mat[i] = (int*)malloc(sizeof(int) * m);    // passo 2
+  }
+}
+```
+
