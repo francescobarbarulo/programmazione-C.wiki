@@ -70,3 +70,18 @@ int main(){
 }
 ```
 
+Per deallocate lo spazio occupato dalla matrice è necessario procedere in modo contrario:
+
+1. Si dealloca ogni array puntato da ciascun elemento contenuto nell'array di puntatori
+
+2. Si dealloca l'array di puntatori
+
+Esempio (continuo dell'esempio precedente):
+
+```c
+for (int i = 0; i < n; i++){
+  free(mat[i]);              // passo 1
+}
+free(mat);                   // passo 2
+```
+
