@@ -70,25 +70,48 @@ a = 5;
 
 Il nome a sinistra dell'operatore di assegnamento individua una variabile (_lvalue_), l'espressione a destra dell'operatore assegnamento rappresenta un valore (_rvalue_).
 
-### Incremento e decremento
+**NOTA**: In C, il tipo _booleano_ (`true`/`false`) viene rappresentato da un valore di tipo intero: `0` (_false_), `non-zero` (_true_).
 
-Una variabile può essere incrementata/decrementata in diversi modi tutti equivalenti:
+## Operatori aritmetici
 
-```c
-int a = 0;
+| Nome operatore | Sintassi |
+| --- | --- |
+| Addizione | `a + b` |
+| Sottrazione | `a - b ` |
+| Moltiplicazione | `a * b` |
+| Divisione | `a / b` |
+| Modulo (Resto) | `a % b` |
+| Incremento | `a++` o `++a` |
+| Decremento | `a--` o `--a` |
 
-a = a + 1; // a = a - 1
-a += 1;    // a -= 1
-a++;       // a--
-++a;       // --a
-```
+## Operatori di confronto
 
-La differenza tra le ultime due si nota quando l'incremento e l'assegnazione sono specificati nella stessa istruzione:
+I tipi aritmetici possono utilizzare gli operatori di confronto, che si dividono in:
 
-```c
-b = a++; // a = 1 e b = 0
-b = ++a; // a = 1 e b = 1
-```
+- operatori di uguaglianza (`==` e `!=`)
+- operatori di relazione
+
+I primi hanno una precedenza più bassa degli altri.
+
+| Nome operatore | Sintassi |
+| --- | --- |
+| Uguale a | `a == b` |
+| Diverso da | `a != b ` |
+| Maggiore di | `a > b` |
+| Minore di | `a < b` |
+| Maggiore o uguale a | `a >= b` |
+| Minore o uguale a | `a <= b` |
+
+Il risultato vale `zero` se la condizione espressa dall'operatore non è verificata (_false_), `non-zero` altrimenti (_true_).
+
+## Operatori logici
+
+| Nome operatore | Sintassi |
+| --- | --- |
+| Negazione (NOT) | `!a` |
+| AND logico | `a && b ` |
+| OR logico | `a \|\| b` |
+
 
 ## Input/Output
 
